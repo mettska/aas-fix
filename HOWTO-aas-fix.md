@@ -4,7 +4,7 @@ This will help you to get AAS running on shark's Community Port on the Xperia 10
 
 You'll find shark's port on: https://github.com/sharks-dev/sailfish-on-murray
 
-And you'll find the needed AAS files on: your other phone.... I won't tell you, how you get the files. You need a running phone with AAS-Support and license and a little bit of knowledge of `zypper`. I used the files from the Jolla C2. The upgrade to Android 15 is already there, surprisingly not installed by default - but my 10IV is running the same version, that is running on my JP.
+And you'll find the needed AAS files on: your other phone.... I won't tell you, how you get the files. But you need a running phone with AAS-Support and license and a little bit of knowledge of `zypper`. **And I have to clarify that you need files for AAS-15! As the my Jolla C2 is still running AAS-13, in its repos you already find the files for AAS-15.** And you'll need them. Only with the files from AAS-13 this workaround won't help you. 
 
 Install AAS first, than you'll notice, that it won't start.
 
