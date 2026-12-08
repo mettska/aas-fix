@@ -1,15 +1,15 @@
-# How to get Jolla Android AppSupport (AAS) starting on the Xperia 10 IV community port
+# How to get Jolla's Android AppSupport (AAS) on the Xperia 10 IV and 10 V community port
 
-This will help you to get AAS running on shark's Community Port on the Xperia 10 IV (Murray - pdx225).
+This will help you to get AAS running on shark's Community Ports on the Xperia 10 IV (Murray - pdx225) and the Xperia 10 V (Zambezi - pdx235).
 
-You'll find shark's port on: https://github.com/sharks-dev/sailfish-on-murray
+You'll find shark's port on: https://github.com/sharks-dev/sailfish-on-murray 
+and: https://github.com/sharks-dev/sailfish-on-zambezi
 
-And you'll find the needed AAS files on: your other phone.... I won't tell you, how you get the files. But you need a running phone with AAS-Support and license and a little bit of knowledge of `zypper`. **And I have to clarify that you need files for AAS-15! As the my Jolla C2 (with SFOS 5.2.0.22) is still running AAS-13, in its repos you already find the files for AAS-15.** And you'll need them. Only with the files from AAS-13 this workaround won't help you. 
+And you'll find the needed AAS files on: your other phone.... I won't tell you, how you get the files. But you need a running phone with AAS-Support and license and a little bit of knowledge of `zypper`. **And I have to clarify that you need files for AAS-15! As the my Jolla C2 (with SFOS 5.2.0.22) is still running AAS-13, in its repos you already find the files for AAS-15.** And you'll need them. The files from AAS-13 wont run on your Xperia. 
 
 Install AAS first, than you'll notice, that it won't start.
 
-This is a workaround, not a real fix. It changes one line in one file. It was
-verified on one device only; use it **at your own risk** and keep the backup. If you are not interested in the background jump to step 3.
+This is a workaround, not a real fix. It changes one line in one file. Use it **at your own risk** and keep the backup. If you are not interested in the background jump to step 3.
 
 ## 1. The symptom
 
